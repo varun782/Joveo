@@ -2,7 +2,7 @@
 
 This directory contains **live end-to-end** runs generated against the Adzuna Jobs API and Google Gemini (`gemini-3.5-flash-lite`).
 
-**Live Demo Video:** [Watch the end-to-end walkthrough](https://drive.google.com/file/d/1czwmL-B1b_j6lht8g1EfPhMmLDAZJMW6/view?usp=drive_link)
+**Live Demo Video:** https://drive.google.com/file/d/1XLejJ0wRfcOLW5GST19wzTrYuA4sJ9uJ/view?usp=drive_link
 
 1. **`data-analyst-london-direct/`** — Clear request (`"Data Analyst, London, UK"`), routed directly to planning and search without a clarification pause.
    - `brief.json`
