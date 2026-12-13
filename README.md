@@ -2,7 +2,7 @@
 
 A CLI agent built with Python, LangGraph, LangChain, Pydantic, Google Gemini, and the Adzuna Jobs API. It takes a hiring request, asks clarifying questions when the role or location is too broad, searches real job postings via model tool-calling, and outputs a structured market brief in JSON and Markdown.
 
-**Live Demo Video:** [Watch the end-to-end walkthrough](https://drive.google.com/file/d/1czwmL-B1b_j6lht8g1EfPhMmLDAZJMW6/view?usp=drive_link)
+**Live Demo Video:** https://drive.google.com/file/d/1XLejJ0wRfcOLW5GST19wzTrYuA4sJ9uJ/view?usp=drive_link
 
 ## Graph Flow
 
