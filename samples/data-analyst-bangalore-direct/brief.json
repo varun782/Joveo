@@ -1,0 +1,1184 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The talent market for Data Analysts in Bangalore features 49 total postings indicating a competitive landscape driven by multiple employers. Salary disclosure stands at 12.2% across 6 postings, with a median salary of 1275000.0 INR. Top required skills include Data Analysis, Analytics, Data Science, Data Analytics, and Data Modeling.",
+  "insights": [
+    {
+      "dimension": "Demand & volume",
+      "finding": "Found 49 unique relevant postings (17 in last 7 days, 49 in last 30 days); top hiring employers: Eurofins GSC IT DC (3), Smiths Detection (2), Euromonitor (2).",
+      "confidence": "High",
+      "supporting_postings": 49,
+      "evidence_ids": [
+        "5983734064",
+        "5969568911",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "5963066900",
+        "5964774530",
+        "5972408749",
+        "5979238099"
+      ]
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "12.2% (6/49) disclosed employer pay; annualized median is INR 1,275,000 (middle 50%: INR 1,100,000 - 1,562,500).",
+      "confidence": "Medium",
+      "supporting_postings": 6,
+      "evidence_ids": [
+        "5987233012",
+        "5997996462",
+        "5964494066",
+        "5963084588",
+        "5967974292",
+        "5993596793"
+      ]
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Most-requested skills across analyzed postings: Data Analysis (12), Analytics (6), Data Science (6), Data Analytics (5), Data Modeling (4).",
+      "confidence": "Medium",
+      "supporting_postings": 12,
+      "evidence_ids": [
+        "5964782207",
+        "5970531286",
+        "5970562569",
+        "5972595057",
+        "5979238099",
+        "5989783492",
+        "5990723811",
+        "5992087736",
+        "5993508417",
+        "5994548741"
+      ]
+    }
+  ],
+  "top_employers": [
+    [
+      "Eurofins GSC IT DC",
+      3
+    ],
+    [
+      "Smiths Detection",
+      2
+    ],
+    [
+      "Euromonitor",
+      2
+    ],
+    [
+      "HyrHub",
+      2
+    ],
+    [
+      "Labcorp",
+      2
+    ]
+  ],
+  "top_skills": [
+    {
+      "skill": "Data Analysis",
+      "posting_count": 12,
+      "share_pct": 24.5,
+      "evidence_ids": [
+        "5964782207",
+        "5970531286",
+        "5970562569",
+        "5972595057",
+        "5979238099",
+        "5989783492",
+        "5990723811",
+        "5992087736",
+        "5993508417",
+        "5994548741"
+      ]
+    },
+    {
+      "skill": "Analytics",
+      "posting_count": 6,
+      "share_pct": 12.2,
+      "evidence_ids": [
+        "5986479610",
+        "5987835937",
+        "5989786317",
+        "5996252513",
+        "5996255177",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "Data Science",
+      "posting_count": 6,
+      "share_pct": 12.2,
+      "evidence_ids": [
+        "5965395340",
+        "5970562569",
+        "5975254354",
+        "5978647204",
+        "5985833675",
+        "5996252513"
+      ]
+    },
+    {
+      "skill": "Data Analytics",
+      "posting_count": 5,
+      "share_pct": 10.2,
+      "evidence_ids": [
+        "5986177203",
+        "5987239980",
+        "5988869388",
+        "5988869393",
+        "5993356835"
+      ]
+    },
+    {
+      "skill": "Data Modeling",
+      "posting_count": 4,
+      "share_pct": 8.2,
+      "evidence_ids": [
+        "5983333533",
+        "5983734064",
+        "5986479610",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "Data Validation",
+      "posting_count": 4,
+      "share_pct": 8.2,
+      "evidence_ids": [
+        "5972408749",
+        "5982300432",
+        "5983734064",
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5973111570",
+        "5988869388",
+        "5988869393"
+      ]
+    },
+    {
+      "skill": "Business Intelligence",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5982300432",
+        "5988869388",
+        "5988869393"
+      ]
+    },
+    {
+      "skill": "Data Governance",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5987835937",
+        "5988271203",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Data Management",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5987835937",
+        "5988271203",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Data Quality",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5972408749",
+        "5987835937",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Life Sciences",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5963084588",
+        "5964494066",
+        "5995666089"
+      ]
+    },
+    {
+      "skill": "SQL",
+      "posting_count": 3,
+      "share_pct": 6.1,
+      "evidence_ids": [
+        "5983734064",
+        "5993596793",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "AI",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5965395340",
+        "5987239980"
+      ]
+    },
+    {
+      "skill": "AI Engineering",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5978647204",
+        "5985833675"
+      ]
+    },
+    {
+      "skill": "Auditing",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5972595057",
+        "5991319463"
+      ]
+    },
+    {
+      "skill": "Biopharma",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5963084588",
+        "5964494066"
+      ]
+    },
+    {
+      "skill": "Clinical Data Analysis",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5963084588",
+        "5964494066"
+      ]
+    },
+    {
+      "skill": "Data Engineering",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5978647204",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "Data Pipelines",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5993596793",
+        "5997996462"
+      ]
+    },
+    {
+      "skill": "Data Visualization",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5984919007",
+        "5986479610"
+      ]
+    },
+    {
+      "skill": "Laboratory Services",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5992087736",
+        "5995667225"
+      ]
+    },
+    {
+      "skill": "Market Research",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5986177203",
+        "5993356835"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5983734064",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "R&D Analytics",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5963084588",
+        "5964494066"
+      ]
+    },
+    {
+      "skill": "Reporting",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5987835937",
+        "5989786317"
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "posting_count": 2,
+      "share_pct": 4.1,
+      "evidence_ids": [
+        "5963084588",
+        "5964494066"
+      ]
+    },
+    {
+      "skill": "API",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963066900"
+      ]
+    },
+    {
+      "skill": "Analytics and Information Management",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997131553"
+      ]
+    },
+    {
+      "skill": "Application Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988869393"
+      ]
+    },
+    {
+      "skill": "Automation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5975254354"
+      ]
+    },
+    {
+      "skill": "Automotive Industry",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990723811"
+      ]
+    },
+    {
+      "skill": "Azure Cloud",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5967974292"
+      ]
+    },
+    {
+      "skill": "BI/reporting tools",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5984919007"
+      ]
+    },
+    {
+      "skill": "Biotechnology",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5995666089"
+      ]
+    },
+    {
+      "skill": "Blockchain",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5975254354"
+      ]
+    },
+    {
+      "skill": "Brand Stewardship",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987462482"
+      ]
+    },
+    {
+      "skill": "Business Analysis",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5967974292"
+      ]
+    },
+    {
+      "skill": "Client Reporting",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5984919007"
+      ]
+    },
+    {
+      "skill": "Cloud Services",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5967974292"
+      ]
+    },
+    {
+      "skill": "Compliance",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963463980"
+      ]
+    },
+    {
+      "skill": "Content Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5970531286"
+      ]
+    },
+    {
+      "skill": "Continuous Improvement",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5995666089"
+      ]
+    },
+    {
+      "skill": "Conversational Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5986479610"
+      ]
+    },
+    {
+      "skill": "DAX",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983734064"
+      ]
+    },
+    {
+      "skill": "Dashboarding",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997996462"
+      ]
+    },
+    {
+      "skill": "Data Cleaning",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Data Cleansing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "Data Discovery",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
+      ]
+    },
+    {
+      "skill": "Data Enrichment",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
+      ]
+    },
+    {
+      "skill": "Data Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963066900"
+      ]
+    },
+    {
+      "skill": "Data Integration",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983333533"
+      ]
+    },
+    {
+      "skill": "Data Migration",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972408749"
+      ]
+    },
+    {
+      "skill": "Data Mining",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Data Preparation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5982300432"
+      ]
+    },
+    {
+      "skill": "Data Reporting",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996255177"
+      ]
+    },
+    {
+      "skill": "Data Research",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5965395340"
+      ]
+    },
+    {
+      "skill": "Data Warehouses",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983333533"
+      ]
+    },
+    {
+      "skill": "Data Warehousing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5984919007"
+      ]
+    },
+    {
+      "skill": "Data-Led Decision Making",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987462482"
+      ]
+    },
+    {
+      "skill": "Database Design",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Database Management",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983333533"
+      ]
+    },
+    {
+      "skill": "Databricks",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972408749"
+      ]
+    },
+    {
+      "skill": "Descriptive Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5985833675"
+      ]
+    },
+    {
+      "skill": "Diagnostics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5995667225"
+      ]
+    },
+    {
+      "skill": "Digital Assets",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5975254354"
+      ]
+    },
+    {
+      "skill": "Digital Media Solutions",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990723811"
+      ]
+    },
+    {
+      "skill": "Digital Transformation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5967974292"
+      ]
+    },
+    {
+      "skill": "E-commerce",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5969568911"
+      ]
+    },
+    {
+      "skill": "ELT",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "ERP",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5969568911"
+      ]
+    },
+    {
+      "skill": "ETL",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "Education Technology",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989783492"
+      ]
+    },
+    {
+      "skill": "Engineering",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963463980"
+      ]
+    },
+    {
+      "skill": "Environment Health and Safety",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972595057"
+      ]
+    },
+    {
+      "skill": "Expected Credit Loss",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987233012"
+      ]
+    },
+    {
+      "skill": "Financial Data Analysis",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991319463"
+      ]
+    },
+    {
+      "skill": "Financial Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964782207"
+      ]
+    },
+    {
+      "skill": "Financial Services",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997131553"
+      ]
+    },
+    {
+      "skill": "Financial Services Software",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988271203"
+      ]
+    },
+    {
+      "skill": "Fintech",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964774530"
+      ]
+    },
+    {
+      "skill": "Governance",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996926719"
+      ]
+    },
+    {
+      "skill": "Healthcare Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5985833675"
+      ]
+    },
+    {
+      "skill": "Healthcare Data",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963066900"
+      ]
+    },
+    {
+      "skill": "Healthcare Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5970531286"
+      ]
+    },
+    {
+      "skill": "IT Portfolio Management",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996926719"
+      ]
+    },
+    {
+      "skill": "Ind AS 109",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987233012"
+      ]
+    },
+    {
+      "skill": "Intelligent Automation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988869393"
+      ]
+    },
+    {
+      "skill": "Interactive Visualizations",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983333533"
+      ]
+    },
+    {
+      "skill": "LIMS",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5969568911"
+      ]
+    },
+    {
+      "skill": "MIS",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997131553"
+      ]
+    },
+    {
+      "skill": "MLOps",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5978647204"
+      ]
+    },
+    {
+      "skill": "Manufacturing Data",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5973111570"
+      ]
+    },
+    {
+      "skill": "Marketing Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987462482"
+      ]
+    },
+    {
+      "skill": "Media Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5982300432"
+      ]
+    },
+    {
+      "skill": "Medical Technology",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5979238099"
+      ]
+    },
+    {
+      "skill": "Metadata Management",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Payments",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964774530"
+      ]
+    },
+    {
+      "skill": "Payments Performance",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991319463"
+      ]
+    },
+    {
+      "skill": "Portfolio Reporting",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987233012"
+      ]
+    },
+    {
+      "skill": "Power Platform",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988869388"
+      ]
+    },
+    {
+      "skill": "Power Query",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983734064"
+      ]
+    },
+    {
+      "skill": "Predictive Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5985833675"
+      ]
+    },
+    {
+      "skill": "Problem Solving",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5973111570"
+      ]
+    },
+    {
+      "skill": "Process Compliance",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996926719"
+      ]
+    },
+    {
+      "skill": "Product Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5984919007"
+      ]
+    },
+    {
+      "skill": "Programmatic Media",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996252513"
+      ]
+    },
+    {
+      "skill": "Programming",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5986177203"
+      ]
+    },
+    {
+      "skill": "Python",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993596793"
+      ]
+    },
+    {
+      "skill": "Quality Assurance",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963463980"
+      ]
+    },
+    {
+      "skill": "Reference Data",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5975254354"
+      ]
+    },
+    {
+      "skill": "Relational Databases",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972370915"
+      ]
+    },
+    {
+      "skill": "Reporting & Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996926719"
+      ]
+    },
+    {
+      "skill": "Retail Analytics",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994548741"
+      ]
+    },
+    {
+      "skill": "Risk Analysis",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987233012"
+      ]
+    },
+    {
+      "skill": "SAP",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5972408749"
+      ]
+    },
+    {
+      "skill": "Salesforce",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996255177"
+      ]
+    },
+    {
+      "skill": "Social Impact Consulting",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993508417"
+      ]
+    },
+    {
+      "skill": "Software",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963463980"
+      ]
+    },
+    {
+      "skill": "Software Engineering",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5987239980"
+      ]
+    },
+    {
+      "skill": "Solution Delivery",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994548741"
+      ]
+    },
+    {
+      "skill": "Strategy",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964782207"
+      ]
+    },
+    {
+      "skill": "Sustainable Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993508417"
+      ]
+    },
+    {
+      "skill": "Tableau",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5997131553"
+      ]
+    },
+    {
+      "skill": "UPI",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964774530"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "INR",
+    "pay_period": "annual",
+    "disclosed_count": 6,
+    "predicted_excluded_count": 0,
+    "incompatible_excluded_count": 0,
+    "disclosure_rate_pct": 12.2,
+    "median_annual": 1275000.0,
+    "p25_annual": 1100000.0,
+    "p75_annual": 1562500.0,
+    "evidence_ids": [
+      "5987233012",
+      "5997996462",
+      "5964494066",
+      "5963084588",
+      "5967974292",
+      "5993596793"
+    ]
+  },
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "INR 1,100,000 - 1,562,500 per year (middle 50%)",
+    "top_skills_to_lead_with": [
+      "Data Analysis",
+      "Analytics",
+      "Data Science",
+      "Data Analytics",
+      "Data Modeling"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "High active demand (49 postings across multiple employers) means pay transparency and ad clarity matter.",
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 50,
+    "postings_relevant": 49,
+    "postings_analyzed": 49,
+    "failed_batches": 0,
+    "broadening_attempts": 0,
+    "assumptions": [
+      "Confidence thresholds: High >= 15 postings, Medium = 5-14 postings, Low < 5 postings."
+    ],
+    "limitations": [
+      "Job postings measure employer demand and provide limited evidence about candidate supply."
+    ]
+  }
+}

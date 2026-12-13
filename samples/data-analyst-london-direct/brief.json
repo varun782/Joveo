@@ -1,0 +1,558 @@
+{
+  "role": "Data Analyst",
+  "location": "London",
+  "summary": "The talent market for Data Analysts in London features 46 total postings and a competitive outlook characterized by high active demand. Employers display a salary disclosure rate of 60.9% across 28 postings, yielding a median salary of 65724.0 GBP. Key required skills for these roles include Data Analysis, Artificial Intelligence, Microsoft Excel, Reporting, and Business Analysis.",
+  "insights": [
+    {
+      "dimension": "Demand & volume",
+      "finding": "Found 46 unique relevant postings (14 in last 7 days, 46 in last 30 days); top hiring employers: Data Idols (4), SR2 REC LTD (2), Arcas Technology Ltd (2).",
+      "confidence": "High",
+      "supporting_postings": 46,
+      "evidence_ids": [
+        "5995011080",
+        "5969341798",
+        "5968768358",
+        "5994412675",
+        "5993717370",
+        "5999891191",
+        "5969430435",
+        "5968619543",
+        "5997892610",
+        "5970392973"
+      ]
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "60.9% (28/46) disclosed employer pay; annualized median is GBP 65,724 (middle 50%: GBP 47,500 - 98,875).",
+      "confidence": "High",
+      "supporting_postings": 28,
+      "evidence_ids": [
+        "5969341798",
+        "5968768358",
+        "5993717370",
+        "5999891191",
+        "5969430435",
+        "5997892610",
+        "5970392973",
+        "5992201469",
+        "5981486190",
+        "5990297004"
+      ]
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Most-requested skills across analyzed postings: Data Analysis (22), Artificial Intelligence (3), Microsoft Excel (3), Reporting (3), Business Analysis (2).",
+      "confidence": "High",
+      "supporting_postings": 22,
+      "evidence_ids": [
+        "5962888230",
+        "5962892955",
+        "5968768358",
+        "5969341798",
+        "5970392973",
+        "5970680896",
+        "5970687719",
+        "5971928653",
+        "5973943507",
+        "5974914283"
+      ]
+    }
+  ],
+  "top_employers": [
+    [
+      "Data Idols",
+      4
+    ],
+    [
+      "SR2 REC LTD",
+      2
+    ],
+    [
+      "Arcas Technology Ltd",
+      2
+    ],
+    [
+      "MW Eat",
+      2
+    ],
+    [
+      "Londons Professional Accountants",
+      1
+    ]
+  ],
+  "top_skills": [
+    {
+      "skill": "Data Analysis",
+      "posting_count": 22,
+      "share_pct": 59.5,
+      "evidence_ids": [
+        "5962888230",
+        "5962892955",
+        "5968768358",
+        "5969341798",
+        "5970392973",
+        "5970680896",
+        "5970687719",
+        "5971928653",
+        "5973943507",
+        "5974914283"
+      ]
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "posting_count": 3,
+      "share_pct": 8.1,
+      "evidence_ids": [
+        "5962888230",
+        "5964588754",
+        "5998041864"
+      ]
+    },
+    {
+      "skill": "Microsoft Excel",
+      "posting_count": 3,
+      "share_pct": 8.1,
+      "evidence_ids": [
+        "5970451089",
+        "5997892610",
+        "5999754587"
+      ]
+    },
+    {
+      "skill": "Reporting",
+      "posting_count": 3,
+      "share_pct": 8.1,
+      "evidence_ids": [
+        "5968619543",
+        "5983278437",
+        "5999891191"
+      ]
+    },
+    {
+      "skill": "Business Analysis",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5964588754",
+        "5970392973"
+      ]
+    },
+    {
+      "skill": "Commercial Analytics",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5989753835",
+        "5990297004"
+      ]
+    },
+    {
+      "skill": "Dashboarding",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5968349937",
+        "5968619543"
+      ]
+    },
+    {
+      "skill": "Data Quality",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5970687719",
+        "5983667295"
+      ]
+    },
+    {
+      "skill": "Data Reconciliation",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5970687719",
+        "5983667295"
+      ]
+    },
+    {
+      "skill": "Data Science",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5981198717",
+        "6000423955"
+      ]
+    },
+    {
+      "skill": "Management Information",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5970451089",
+        "5996339439"
+      ]
+    },
+    {
+      "skill": "Modelling",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5962888230",
+        "5986331388"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "posting_count": 2,
+      "share_pct": 5.4,
+      "evidence_ids": [
+        "5993717370",
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "AI Governance",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5962888230"
+      ]
+    },
+    {
+      "skill": "Analytics Engineering",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5999891191"
+      ]
+    },
+    {
+      "skill": "Anti-Money Laundering",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5973943507"
+      ]
+    },
+    {
+      "skill": "Business Intelligence",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5993717370"
+      ]
+    },
+    {
+      "skill": "Change Management",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5998041864"
+      ]
+    },
+    {
+      "skill": "Customer Analytics",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5969430435"
+      ]
+    },
+    {
+      "skill": "Customer Behaviour Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "6000423955"
+      ]
+    },
+    {
+      "skill": "DAX",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "Dashboard Design",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5983278437"
+      ]
+    },
+    {
+      "skill": "Data Cleansing",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5993717370"
+      ]
+    },
+    {
+      "skill": "Data Integrity",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5983278437"
+      ]
+    },
+    {
+      "skill": "Data Interpretation",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5970451089"
+      ]
+    },
+    {
+      "skill": "Data Manipulation",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5999754587"
+      ]
+    },
+    {
+      "skill": "Data Modelling",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "Data Product Management",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5964588754"
+      ]
+    },
+    {
+      "skill": "Data Remediation",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5968768358"
+      ]
+    },
+    {
+      "skill": "Experimentation",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5969430435"
+      ]
+    },
+    {
+      "skill": "Financial Crime Compliance",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5973943507"
+      ]
+    },
+    {
+      "skill": "Healthcare Data Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5974915000"
+      ]
+    },
+    {
+      "skill": "Insurance Broking",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5996339439"
+      ]
+    },
+    {
+      "skill": "KPI Reporting",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5968349937"
+      ]
+    },
+    {
+      "skill": "Machine Learning",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5981198717"
+      ]
+    },
+    {
+      "skill": "Marketing Analytics",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5969430435"
+      ]
+    },
+    {
+      "skill": "Microsoft Fabric",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "Microsoft Power Query",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5999754587"
+      ]
+    },
+    {
+      "skill": "Operational Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5968349937"
+      ]
+    },
+    {
+      "skill": "Pivot Tables",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5999754587"
+      ]
+    },
+    {
+      "skill": "Power Query",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "Product Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5968349937"
+      ]
+    },
+    {
+      "skill": "Research",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5998043809"
+      ]
+    },
+    {
+      "skill": "SQL",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "skill": "Statistical Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5998043809"
+      ]
+    },
+    {
+      "skill": "Systems Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5970680896"
+      ]
+    },
+    {
+      "skill": "Tableau",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5993717370"
+      ]
+    },
+    {
+      "skill": "ThoughtSpot",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5968619543"
+      ]
+    },
+    {
+      "skill": "Treasury Data Analysis",
+      "posting_count": 1,
+      "share_pct": 2.7,
+      "evidence_ids": [
+        "5995846716"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "GBP",
+    "pay_period": "annual",
+    "disclosed_count": 28,
+    "predicted_excluded_count": 18,
+    "incompatible_excluded_count": 0,
+    "disclosure_rate_pct": 60.9,
+    "median_annual": 65724.0,
+    "p25_annual": 47500.0,
+    "p75_annual": 98875.0,
+    "evidence_ids": [
+      "5969341798",
+      "5968768358",
+      "5993717370",
+      "5999891191",
+      "5969430435",
+      "5997892610",
+      "5970392973",
+      "5992201469",
+      "5981486190",
+      "5990297004",
+      "5970451089",
+      "5981031247",
+      "5986331388",
+      "5998041864",
+      "5970680896"
+    ]
+  },
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band": "GBP 47,500 - 98,875 per year (middle 50%)",
+    "top_skills_to_lead_with": [
+      "Data Analysis",
+      "Artificial Intelligence",
+      "Microsoft Excel",
+      "Reporting",
+      "Business Analysis"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "High active demand (46 postings across multiple employers) means pay transparency and ad clarity matter.",
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 50,
+    "postings_relevant": 46,
+    "postings_analyzed": 37,
+    "failed_batches": 1,
+    "broadening_attempts": 0,
+    "assumptions": [
+      "Confidence thresholds: High >= 15 postings, Medium = 5-14 postings, Low < 5 postings.",
+      "Excluded 18 Adzuna-predicted salaries from employer-disclosed pay statistics."
+    ],
+    "limitations": [
+      "Job postings measure employer demand and provide limited evidence about candidate supply.",
+      "1 LLM extraction batch(es) failed and were excluded from analyzed counts."
+    ]
+  }
+}

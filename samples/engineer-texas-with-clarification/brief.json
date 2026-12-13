@@ -1,0 +1,1171 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "The talent market for Software Engineers in Austin, TX features 50 total postings indicating competitive high active demand. Only 12.0% of these postings provide salary disclosure, which translates to 6 postings with a median of 169000.0 USD. Key skills in demand include Distributed Systems, Software Development, Python, Search AI, and AI.",
+  "insights": [
+    {
+      "dimension": "Demand & volume",
+      "finding": "Found 50 unique relevant postings (31 in last 7 days, 50 in last 30 days); top hiring employers: Elastic (12), Oracle Corporation (4), Charles Schwab (3).",
+      "confidence": "High",
+      "supporting_postings": 50,
+      "evidence_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994772344",
+        "5996233668",
+        "5994422570",
+        "5996234281",
+        "5994772126",
+        "5988225894",
+        "5989975507"
+      ]
+    },
+    {
+      "dimension": "Compensation",
+      "finding": "12.0% (6/50) disclosed employer pay; annualized median is USD 169,000 (middle 50%: USD 138,750 - 197,000).",
+      "confidence": "Medium",
+      "supporting_postings": 6,
+      "evidence_ids": [
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "5989004465",
+        "5968756436"
+      ]
+    },
+    {
+      "dimension": "Skills",
+      "finding": "Most-requested skills across analyzed postings: Distributed Systems (10), Software Development (8), Python (6), Search AI (6), AI (5).",
+      "confidence": "Medium",
+      "supporting_postings": 10,
+      "evidence_ids": [
+        "5973283151",
+        "5989973342",
+        "5993502129",
+        "5993502250",
+        "5993502432",
+        "5993502454",
+        "5993502921",
+        "5993502930",
+        "5996234281",
+        "6000390924"
+      ]
+    }
+  ],
+  "top_employers": [
+    [
+      "Elastic",
+      12
+    ],
+    [
+      "Oracle Corporation",
+      4
+    ],
+    [
+      "Charles Schwab",
+      3
+    ],
+    [
+      "Procore",
+      3
+    ],
+    [
+      "IBM",
+      2
+    ]
+  ],
+  "top_skills": [
+    {
+      "skill": "Distributed Systems",
+      "posting_count": 10,
+      "share_pct": 20.0,
+      "evidence_ids": [
+        "5973283151",
+        "5989973342",
+        "5993502129",
+        "5993502250",
+        "5993502432",
+        "5993502454",
+        "5993502921",
+        "5993502930",
+        "5996234281",
+        "6000390924"
+      ]
+    },
+    {
+      "skill": "Software Development",
+      "posting_count": 8,
+      "share_pct": 16.0,
+      "evidence_ids": [
+        "5975947797",
+        "5989004465",
+        "5994772126",
+        "5994772344",
+        "5996233668",
+        "5996234281",
+        "5996272946",
+        "5996272974"
+      ]
+    },
+    {
+      "skill": "Python",
+      "posting_count": 6,
+      "share_pct": 12.0,
+      "evidence_ids": [
+        "5963697715",
+        "5989975507",
+        "5989978241",
+        "5992379177",
+        "5992379691",
+        "5993735106"
+      ]
+    },
+    {
+      "skill": "Search AI",
+      "posting_count": 6,
+      "share_pct": 12.0,
+      "evidence_ids": [
+        "5993502319",
+        "5993502454",
+        "5993502878",
+        "5993502915",
+        "5993502930",
+        "5993502952"
+      ]
+    },
+    {
+      "skill": "AI",
+      "posting_count": 5,
+      "share_pct": 10.0,
+      "evidence_ids": [
+        "5963355421",
+        "5966895741",
+        "5968756436",
+        "5996272946",
+        "5996272974"
+      ]
+    },
+    {
+      "skill": "Java",
+      "posting_count": 5,
+      "share_pct": 10.0,
+      "evidence_ids": [
+        "5989972318",
+        "5991299887",
+        "5991300544",
+        "5996234281",
+        "5998545109"
+      ]
+    },
+    {
+      "skill": "C/C++",
+      "posting_count": 4,
+      "share_pct": 8.0,
+      "evidence_ids": [
+        "5963697715",
+        "5989975507",
+        "5989978241",
+        "5993735106"
+      ]
+    },
+    {
+      "skill": "Cloud Native",
+      "posting_count": 4,
+      "share_pct": 8.0,
+      "evidence_ids": [
+        "5973283151",
+        "5996272946",
+        "5996272974",
+        "5998555187"
+      ]
+    },
+    {
+      "skill": "Linux",
+      "posting_count": 4,
+      "share_pct": 8.0,
+      "evidence_ids": [
+        "5963697715",
+        "5989978241",
+        "5993735106",
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "Cloud-Native",
+      "posting_count": 3,
+      "share_pct": 6.0,
+      "evidence_ids": [
+        "5998097841",
+        "5998545109",
+        "5999307225"
+      ]
+    },
+    {
+      "skill": "Database Internals",
+      "posting_count": 3,
+      "share_pct": 6.0,
+      "evidence_ids": [
+        "5993502129",
+        "5993502454",
+        "5993502915"
+      ]
+    },
+    {
+      "skill": "Elasticsearch",
+      "posting_count": 3,
+      "share_pct": 6.0,
+      "evidence_ids": [
+        "5993502432",
+        "5993502878",
+        "5993502929"
+      ]
+    },
+    {
+      "skill": "TypeScript",
+      "posting_count": 3,
+      "share_pct": 6.0,
+      "evidence_ids": [
+        "5975947797",
+        "5992379177",
+        "5992379691"
+      ]
+    },
+    {
+      "skill": "Wireless Communication",
+      "posting_count": 3,
+      "share_pct": 6.0,
+      "evidence_ids": [
+        "5963697715",
+        "5989975507",
+        "5993735106"
+      ]
+    },
+    {
+      "skill": "3GPP",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5963697715",
+        "5989975507"
+      ]
+    },
+    {
+      "skill": "4G LTE",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5989975507",
+        "5993735106"
+      ]
+    },
+    {
+      "skill": "5G NR",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5989975507",
+        "5993735106"
+      ]
+    },
+    {
+      "skill": "AI Agents",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5983862005",
+        "5991316867"
+      ]
+    },
+    {
+      "skill": "Analytics",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5998097841",
+        "5999307225"
+      ]
+    },
+    {
+      "skill": "C++",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5988076392",
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "CI/CD",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5992379691",
+        "5993502319"
+      ]
+    },
+    {
+      "skill": "Cloud Infrastructure",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5989973342",
+        "6000390924"
+      ]
+    },
+    {
+      "skill": "Full-Stack",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5968756436",
+        "5989972318"
+      ]
+    },
+    {
+      "skill": "GCP",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5998545109",
+        "5998555187"
+      ]
+    },
+    {
+      "skill": "Lucene",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5993502432",
+        "5993502929"
+      ]
+    },
+    {
+      "skill": "Performance Tuning",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5993502930",
+        "5993502952"
+      ]
+    },
+    {
+      "skill": "React",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5989004465",
+        "5989972318"
+      ]
+    },
+    {
+      "skill": "Storage Engine",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5993502129",
+        "5993502915"
+      ]
+    },
+    {
+      "skill": "Vector Search",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5993502878",
+        "5993502929"
+      ]
+    },
+    {
+      "skill": "Web Apps",
+      "posting_count": 2,
+      "share_pct": 4.0,
+      "evidence_ids": [
+        "5992379177",
+        "5992379691"
+      ]
+    },
+    {
+      "skill": "5G-Advanced",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963697715"
+      ]
+    },
+    {
+      "skill": "AI Frameworks",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989972318"
+      ]
+    },
+    {
+      "skill": "AI Models",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5980531765"
+      ]
+    },
+    {
+      "skill": "AI Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988225894"
+      ]
+    },
+    {
+      "skill": "API Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5998545109"
+      ]
+    },
+    {
+      "skill": "API Integrations",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5992379177"
+      ]
+    },
+    {
+      "skill": "API Security",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991300544"
+      ]
+    },
+    {
+      "skill": "APIs",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989972318"
+      ]
+    },
+    {
+      "skill": "Algorithms",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "Application Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990067081"
+      ]
+    },
+    {
+      "skill": "Architectural Design",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994772344"
+      ]
+    },
+    {
+      "skill": "Automation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5992379177"
+      ]
+    },
+    {
+      "skill": "B2B Technology",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502239"
+      ]
+    },
+    {
+      "skill": "Backend Development",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991299887"
+      ]
+    },
+    {
+      "skill": "Billing Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990067081"
+      ]
+    },
+    {
+      "skill": "Browser",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963355421"
+      ]
+    },
+    {
+      "skill": "Cloud Architecture",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861431"
+      ]
+    },
+    {
+      "skill": "Cloud Billing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502921"
+      ]
+    },
+    {
+      "skill": "Cloud Security",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502239"
+      ]
+    },
+    {
+      "skill": "Cloud Services",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5973283151"
+      ]
+    },
+    {
+      "skill": "Control Plane",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502328"
+      ]
+    },
+    {
+      "skill": "Cross Domain Solutions",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "6000390924"
+      ]
+    },
+    {
+      "skill": "Crypto",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991316867"
+      ]
+    },
+    {
+      "skill": "Data Engineering",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996233668"
+      ]
+    },
+    {
+      "skill": "Data Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988225894"
+      ]
+    },
+    {
+      "skill": "Data Optimization",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502952"
+      ]
+    },
+    {
+      "skill": "Data Structures",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "Data Transformation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988225894"
+      ]
+    },
+    {
+      "skill": "Data-driven Insights",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983862005"
+      ]
+    },
+    {
+      "skill": "Derivatives",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991316867"
+      ]
+    },
+    {
+      "skill": "Digital Platform",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502239"
+      ]
+    },
+    {
+      "skill": "Digital Transformation",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991299887"
+      ]
+    },
+    {
+      "skill": "Distributed Processing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5980531765"
+      ]
+    },
+    {
+      "skill": "Edge Computing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5980531765"
+      ]
+    },
+    {
+      "skill": "Enterprise Integration",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5998555187"
+      ]
+    },
+    {
+      "skill": "Enterprise Resource Planning",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5990067081"
+      ]
+    },
+    {
+      "skill": "Event-driven Architecture",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5998555187"
+      ]
+    },
+    {
+      "skill": "FedRAMP",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861431"
+      ]
+    },
+    {
+      "skill": "Financial Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991299887"
+      ]
+    },
+    {
+      "skill": "Full-Stack Architecture",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5975947797"
+      ]
+    },
+    {
+      "skill": "Generative AI",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964988857"
+      ]
+    },
+    {
+      "skill": "Git",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5992379691"
+      ]
+    },
+    {
+      "skill": "High Frequency Trading",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988076392"
+      ]
+    },
+    {
+      "skill": "IAM",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502328"
+      ]
+    },
+    {
+      "skill": "Identity Platforms",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991300544"
+      ]
+    },
+    {
+      "skill": "Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996272974"
+      ]
+    },
+    {
+      "skill": "Infrastructure as Code",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861431"
+      ]
+    },
+    {
+      "skill": "LLMs",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989972318"
+      ]
+    },
+    {
+      "skill": "Logging",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989973342"
+      ]
+    },
+    {
+      "skill": "Low-Latency Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5991300544"
+      ]
+    },
+    {
+      "skill": "MAC",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "Machine Learning",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988076392"
+      ]
+    },
+    {
+      "skill": "Micro Front-ends",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861164"
+      ]
+    },
+    {
+      "skill": "Microservices",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5973283151"
+      ]
+    },
+    {
+      "skill": "Monitoring",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989973342"
+      ]
+    },
+    {
+      "skill": "NAS",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "Observability",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989973342"
+      ]
+    },
+    {
+      "skill": "Open Source",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964988857"
+      ]
+    },
+    {
+      "skill": "Orchestration",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988225894"
+      ]
+    },
+    {
+      "skill": "PDCP",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "PHY",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "Platform Billing Core",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502921"
+      ]
+    },
+    {
+      "skill": "Platform Control Plane",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502250"
+      ]
+    },
+    {
+      "skill": "Platform Engineering",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502319"
+      ]
+    },
+    {
+      "skill": "Platform Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983862005"
+      ]
+    },
+    {
+      "skill": "Platform Security",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502328"
+      ]
+    },
+    {
+      "skill": "Predictive AI",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964988857"
+      ]
+    },
+    {
+      "skill": "Provisioning Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861431"
+      ]
+    },
+    {
+      "skill": "Query Engine",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502454"
+      ]
+    },
+    {
+      "skill": "RLC",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "RRC",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    },
+    {
+      "skill": "Real-time Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "Ruby",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861164"
+      ]
+    },
+    {
+      "skill": "Rust",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994422570"
+      ]
+    },
+    {
+      "skill": "SaaS Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861164"
+      ]
+    },
+    {
+      "skill": "Search Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502432"
+      ]
+    },
+    {
+      "skill": "Secure Compute",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5996272946"
+      ]
+    },
+    {
+      "skill": "Security",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5963355421"
+      ]
+    },
+    {
+      "skill": "Security Policies",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "6000390924"
+      ]
+    },
+    {
+      "skill": "Serverless",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502250"
+      ]
+    },
+    {
+      "skill": "Similarity Search",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5993502929"
+      ]
+    },
+    {
+      "skill": "Sovereign AI",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5964988857"
+      ]
+    },
+    {
+      "skill": "Supply Chain Management",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5966895741"
+      ]
+    },
+    {
+      "skill": "System Scalability",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5994772126"
+      ]
+    },
+    {
+      "skill": "Test and Measurement",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5999307225"
+      ]
+    },
+    {
+      "skill": "Testing",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989004465"
+      ]
+    },
+    {
+      "skill": "Trading Infrastructure",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5988076392"
+      ]
+    },
+    {
+      "skill": "UI/UX",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861164"
+      ]
+    },
+    {
+      "skill": "Web Backend",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5983861164"
+      ]
+    },
+    {
+      "skill": "Wireless Systems",
+      "posting_count": 1,
+      "share_pct": 2.0,
+      "evidence_ids": [
+        "5989978241"
+      ]
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "pay_period": "annual",
+    "disclosed_count": 6,
+    "predicted_excluded_count": 44,
+    "incompatible_excluded_count": 0,
+    "disclosure_rate_pct": 12.0,
+    "median_annual": 169000.0,
+    "p25_annual": 138750.0,
+    "p75_annual": 197000.0,
+    "evidence_ids": [
+      "5996272974",
+      "5996272946",
+      "5975947797",
+      "5994422570",
+      "5989004465",
+      "5968756436"
+    ]
+  },
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": "USD 138,750 - 197,000 per year (middle 50%)",
+    "top_skills_to_lead_with": [
+      "Distributed Systems",
+      "Software Development",
+      "Python",
+      "Search AI",
+      "AI"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "High active demand (50 postings across multiple employers) means pay transparency and ad clarity matter.",
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "questions": [
+          "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)?",
+          "Which city or specific region in Texas are you targeting for this role?"
+        ],
+        "answer": "software engineer"
+      },
+      {
+        "questions": [
+          "Which specific city or metro area should we target (e.g., Austin, TX) rather than 'Texas'?"
+        ],
+        "answer": "austin,tx"
+      }
+    ],
+    "postings_fetched": 50,
+    "postings_relevant": 50,
+    "postings_analyzed": 50,
+    "failed_batches": 0,
+    "broadening_attempts": 0,
+    "assumptions": [
+      "Confidence thresholds: High >= 15 postings, Medium = 5-14 postings, Low < 5 postings.",
+      "Excluded 44 Adzuna-predicted salaries from employer-disclosed pay statistics."
+    ],
+    "limitations": [
+      "Job postings measure employer demand and provide limited evidence about candidate supply."
+    ]
+  }
+}

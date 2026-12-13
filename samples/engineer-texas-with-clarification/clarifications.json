@@ -1,0 +1,15 @@
+[
+  {
+    "questions": [
+      "What specific type of engineer are you looking to hire (e.g., Software Engineer, Civil Engineer, Mechanical Engineer)?",
+      "Which city or specific region in Texas are you targeting for this role?"
+    ],
+    "answer": "software engineer"
+  },
+  {
+    "questions": [
+      "Which specific city or metro area should we target (e.g., Austin, TX) rather than 'Texas'?"
+    ],
+    "answer": "austin,tx"
+  }
+]
