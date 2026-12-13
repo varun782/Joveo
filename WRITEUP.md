@@ -1,6 +1,6 @@
 # Talent Market Scout Agent - Write-up
 
-**Live Demo Video:** [Watch the end-to-end walkthrough](https://drive.google.com/file/d/1czwmL-B1b_j6lht8g1EfPhMmLDAZJMW6/view?usp=drive_link)
+**Live Demo Video:** https://drive.google.com/file/d/1XLejJ0wRfcOLW5GST19wzTrYuA4sJ9uJ/view?usp=drive_link
 
 ## 1. Architecture and State Design
 
